@@ -13,8 +13,9 @@ I am a Computer Science graduate and currently pursuing MCA. I have completed Da
 - Data Cleaning | EDA | Data Visualization
 
 ### 📊 My Projects
-1. Healthcare Analytics Project
-2. Sales & Business Performance Dashboard
+1. [Healthcare Analytics Project](https://github.com/vaishnavibhangade2005-glitch/Healthcare-Analytics-Project)
+
+2. [Sales & Business Performance Dashboard](https://github.com/vaishnavibhangade2005-glitch/Sales-Business-Performance-Dashboard)
 3. Retail Sales & Customer Analysis using SQL
 
 ### 🎯 Career Goal
